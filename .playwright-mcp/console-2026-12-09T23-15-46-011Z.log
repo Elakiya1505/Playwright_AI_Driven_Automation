@@ -1,0 +1,5 @@
+[    1095ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[    3265ms] [ERROR] Access to font at 'https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.woff2' from origin 'https://cloudberrystore.services' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://cloudberrystore.services/:0
+[    3266ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.woff2:0
+[    3791ms] [ERROR] Access to font at 'https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.ttf' from origin 'https://cloudberrystore.services' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://cloudberrystore.services/:0
+[    3792ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.ttf:0

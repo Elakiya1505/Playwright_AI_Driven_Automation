@@ -1,0 +1,6 @@
+[     372ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[    6955ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[    7165ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb:0
+[   23903ms] [LOG] {error: Object} @ https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb:794
+[   59765ms] [LOG] {success: Success: Your guest account information has been saved!} @ https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb:794
+[   73408ms] [LOG] {error: No Payment options are available. Please <a href="…mp;language=en-gb">contact us</a> for assistance!} @ https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb:918

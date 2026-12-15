@@ -1,0 +1,2 @@
+[     387ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[     438ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.cloudberrystore.services/index.php?route=account/register&language=en-gb:0

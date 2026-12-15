@@ -1,0 +1,9 @@
+[    1005ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[    3057ms] [ERROR] Access to font at 'https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.woff2' from origin 'https://cloudberrystore.services' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://cloudberrystore.services/:0
+[    3058ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.woff2:0
+[    3603ms] [ERROR] Access to font at 'https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.ttf' from origin 'https://cloudberrystore.services' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://cloudberrystore.services/:0
+[    3603ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.cloudberrystore.services/catalog/view/stylesheet/fonts/fontawesome/webfonts/fa-solid-900.ttf:0
+[   26417ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[   39518ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
+[   59587ms] [LOG] {success: Success: You have added <a href="https://www.cloud…ckout/cart&amp;language=en-gb">shopping cart</a>!} @ https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=43&path=20:434
+[   65894ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'interest-cohort'. @ :0
